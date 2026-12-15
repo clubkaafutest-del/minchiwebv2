@@ -4,12 +4,19 @@ import { Menu, X, ArrowRight, ChevronDown, LayoutGrid, Building2, Sparkles, Badg
 import Logo from './Logo';
 
 const solutions = [
-  { label: 'Minchi Apps', to: '/apps', icon: LayoutGrid, desc: 'You manage your business' },
-  { label: 'Minchi Business', to: '/business', icon: Building2, desc: 'We manage your information' },
+  { label: 'MinchiHQ', to: '/', icon: LayoutGrid, desc: 'Your intelligent business headquarters' },
+  { label: 'Minchi Business', to: '/business', icon: Building2, desc: 'Advanced management and coordination' },
+  { label: 'Minchi Apps', to: '/apps', icon: LayoutGrid, desc: 'Specialized applications for operations' },
+  { label: 'Minchi Operate', to: '/serve', icon: Users, desc: 'Human operational support and execution' },
+  { label: 'Minchi Pro', to: '/pro', icon: BadgeCheck, desc: 'Professional expertise and services' },
   { label: 'Minchi AI', to: '/ai', icon: Sparkles, desc: 'Ask your business. Get answers.' },
-  { label: 'Minchi IoT', to: '/iot', icon: RadioTower, desc: 'Sensors, savings & smart service' },
-  { label: 'Minchi Pro', to: '/pro', icon: BadgeCheck, desc: 'Professionals, connected' },
+  { label: 'Minchi IoT', to: '/iot', icon: RadioTower, desc: 'Connected devices and infrastructure' },
+  { label: 'Minchi APIs', to: '/apis', icon: NetworkIcon, desc: 'Supported software and system connections' },
 ];
+
+function NetworkIcon({ className = '' }: { className?: string }) {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /><path d="M10 6.5h4a3 3 0 0 1 3 3V14" /><path d="M14 17.5h-4a3 3 0 0 1-3-3V10" /></svg>;
+}
 
 interface NavGroup {
   label: string;
@@ -180,7 +187,7 @@ export default function Navbar() {
     };
   }, [open]);
 
-  const isSolutionsActive = ['/apps', '/business', '/ai', '/iot', '/pro'].some((p) =>
+  const isSolutionsActive = ['/', '/apps', '/business', '/serve', '/ai', '/iot', '/pro', '/apis'].some((p) =>
     location.pathname.startsWith(p)
   );
 
