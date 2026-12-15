@@ -2,25 +2,27 @@
 
 ## Product intent & audience
 
-- Web project branded around "Minchi" family of products: a homepage plus product pages including "Minchi Operate" and "Minchi Pro".
-- Audience/context not yet explicitly stated; appears to be a marketing/product site with an ecosystem of related tools.
+- "Minchi" product ecosystem marketing site: homepage plus product pages (Minchi Operate, Minchi Pro), with an ecosystem list and extensions (Business, Apps, Operate, Pro, IoT, APIs).
+- Audience not explicitly stated; positioned as a suite of business-facing tools.
 
 ## Brand personality & voice
 
-- Product-line branding ("Minchi" ecosystem); tone inferred as product-focused, not yet characterized.
+- Product-focused branding across a "Minchi" family; each product has its own distinct icon.
 
 ## Visual design & UX direction
 
-- Homepage features an "ecosystem" list showcasing the product family (Minchi Operate, Minchi Pro, etc.).
-- A shared graphics library is used across pages; keep code types consistent when extending it.
+- Homepage hero: desktop dashboard with floating "Ask Minchi AI" card; **no phone/mobile overlay** — user prefers hero without mobile mockups.
+- Device mockups must use realistic aspect ratios (tablet = portrait, taller than wide) and avoid overlapping/colliding with adjacent device frames in "Everywhere you work" section.
+- Feature/extension cards should feel complete: each card gets a distinct icon plus ~3 short capability points with checkmarks.
+- Shared graphics library across pages; keep code types consistent when extending it.
 
 ## Decisions, constraints & rationale
 
 - Framework: Vite + React.
-- Vite error overlay issues so far were resolvable by: ensuring new page files exist on disk before imports load, and fixing syntax omissions (missing commas in JSX/array lists) in the homepage ecosystem list.
-- Changes are validated with type checking and production build before considering preview fixed.
+- Past Vite error overlays were resolved by ensuring new page files exist on disk before imports load, and fixing missing commas in JSX/array lists; changes validated via type check + production build.
+- Completed: hero phone overlay removal, tablet aspect-ratio fix, full build-out of six "Your business. Your pace." cards (Business, Apps, Operate, Pro, IoT, APIs).
 
 ## Open questions & assumptions
 
 - No `.bolt/prompt` present; no user-defined global instructions yet.
-- Exact product purpose, audience, and full page inventory (beyond Operate/Pro) are unconfirmed.
+- Exact product purposes, audience, and full page inventory beyond Operate/Pro remain unconfirmed.
