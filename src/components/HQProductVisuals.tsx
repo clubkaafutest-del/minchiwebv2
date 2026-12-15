@@ -146,7 +146,7 @@ export function DeviceStackVisual({ className = '' }: { className?: string }) {
 }
 
 export function ConnectionVisual({ className = '' }: { className?: string }) {
-  const systems: { label: string; icon: LucideIcon }[] = [
+  const systems: { label: string; icon: React.ComponentType<{ className?: string }> }[] = [
     { label: 'Banking', icon: Banknote },
     { label: 'Accounting', icon: FileText },
     { label: 'POS', icon: ReceiptText },

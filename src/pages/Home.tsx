@@ -52,7 +52,7 @@ const steps = [
 const extensions = [
   { title: 'Minchi Business', body: 'Advanced business management and coordination.', to: '/business', icon: BriefcaseBusiness },
   { title: 'Minchi Apps', body: 'Specialized applications for daily operations.', to: '/apps', icon: Network },
-  { title: 'Minchi Operate', body: 'Human operational support and execution.', to: '/operate', icon: Users }
+  { title: 'Minchi Operate', body: 'Human operational support and execution.', to: '/operate', icon: Users },
   { title: 'Minchi Pro', body: 'Professional expertise and services.', to: '/pro', icon: Sparkles },
   { title: 'Minchi IoT', body: 'Connected devices and physical infrastructure.', to: '/iot', icon: Network },
   { title: 'Minchi APIs', body: 'Connect supported software and business systems.', to: '/apis', icon: CloudUpload },
