@@ -4,10 +4,9 @@ import { Menu, X, ArrowRight, ChevronDown, LayoutGrid, Building2, Sparkles, Badg
 import Logo from './Logo';
 
 const solutions = [
-  { label: 'MinchiHQ', to: '/', icon: LayoutGrid, desc: 'Your intelligent business headquarters' },
   { label: 'Minchi Business', to: '/business', icon: Building2, desc: 'Advanced management and coordination' },
   { label: 'Minchi Apps', to: '/apps', icon: LayoutGrid, desc: 'Specialized applications for operations' },
-  { label: 'Minchi Operate', to: '/serve', icon: Users, desc: 'Human operational support and execution' },
+  { label: 'Minchi Operate', to: '/operate', icon: Users, desc: 'Human operational support and execution' },
   { label: 'Minchi Pro', to: '/pro', icon: BadgeCheck, desc: 'Professional expertise and services' },
   { label: 'Minchi AI', to: '/ai', icon: Sparkles, desc: 'Ask your business. Get answers.' },
   { label: 'Minchi IoT', to: '/iot', icon: RadioTower, desc: 'Connected devices and infrastructure' },
@@ -187,7 +186,7 @@ export default function Navbar() {
     };
   }, [open]);
 
-  const isSolutionsActive = ['/', '/apps', '/business', '/serve', '/ai', '/iot', '/pro', '/apis'].some((p) =>
+  const isSolutionsActive = ['/apps', '/business', '/operate', '/ai', '/iot', '/pro', '/apis'].some((p) =>
     location.pathname.startsWith(p)
   );
 

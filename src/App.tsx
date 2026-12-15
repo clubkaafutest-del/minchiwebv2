@@ -4,6 +4,7 @@ import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import Serve from './pages/Serve';
+import Operate from './pages/Operate';
 import Apps from './pages/Apps';
 import Business from './pages/Business';
 import About from './pages/About';
@@ -28,6 +29,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/serve" element={<Serve />} />
+            <Route path="/operate" element={<Operate />} />
             <Route path="/apps" element={<Apps />} />
             <Route path="/business" element={<Business />} />
             <Route path="/pro" element={<Pro />} />

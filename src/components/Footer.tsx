@@ -11,9 +11,11 @@ const columns: { title: string; links: FooterLink[] }[] = [
     links: [
       { label: 'Minchi Business', to: '/business' },
       { label: 'Minchi Apps', to: '/apps' },
+      { label: 'Minchi Operate', to: '/operate' },
+      { label: 'Minchi Pro', to: '/pro' },
       { label: 'Minchi AI', to: '/ai' },
       { label: 'Minchi IoT', to: '/iot' },
-      { label: 'Minchi Pro', to: '/pro' },
+      { label: 'Minchi APIs', to: '/apis' },
     ],
   },
   {
@@ -50,7 +52,7 @@ export default function Footer() {
           <div>
             <Logo variant="white" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-navy-200">
-              A modern business management company powered by technology. We help businesses manage information and operations more effectively.
+              MinchiHQ is the neo headquarters of every business — a simple place to capture information, understand what is happening and grow into more capabilities.
             </p>
             <p className="mt-6 font-display text-2xl font-semibold tracking-tightest">
               Business. <span className="gradient-brand-text">Refreshed.</span>
